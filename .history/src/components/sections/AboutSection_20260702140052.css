@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+/* ---------- Tokens ---------- */
+.svph-about {
+  --red: #C4161C;
+  --red-dark: #8B0F14;
+  --red-tint: #FDEBEC;
+  --green: #146C34;
+  --green-dark: #0D4423;
+  --green-tint: #E9F5EE;
+  --white: #FFFFFF;
+  --paper: #FAF9F6;
+  --ink: #14181A;
+  --muted: #5B6570;
+  --line: #E7E3D9;
+
+  position: relative;
+  overflow: hidden;
+  background: var(--white);
+  padding: 36px 24px;
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+}
+
+.svph-about * {
+  box-sizing: border-box;
+}
+
+.svph-about .display {
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+.svph-about .inner {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- Corner accents ---------- */
+.svph-about .accent-corner {
+  position: absolute;
+  top: -90px;
+  left: -90px;
+  width: 280px;
+  height: 280px;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, var(--red), var(--red-dark));
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.svph-about .accent-glow {
+  position: absolute;
+  bottom: -120px;
+  right: -120px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: var(--green);
+  opacity: 0.06;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+/* ---------- Whole-section grid: LEFT text, RIGHT image ---------- */
+.svph-about .section-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 992px) {
+  .svph-about .section-grid {
+    grid-template-columns: minmax(0, 480px) minmax(0, 380px);
+    gap: 48px;
+    align-items: start;
+  }
+
+  .svph-about .section-text { order: 1; }
+  .svph-about .section-visual { order: 2; }
+}
+
+.svph-about .section-text {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Eyebrow + Headline ---------- */
+.svph-about .eyebrow-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.svph-about .eyebrow-rule {
+  width: 32px;
+  height: 1px;
+  background: var(--red);
+}
+
+.svph-about .eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: var(--red);
+}
+
+.svph-about .headline {
+  max-width: 700px;
+  margin-top: 16px;
+  font-size: 38px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.svph-about .headline .accent {
+  color: var(--green);
+}
+
+.svph-about .intro {
+  max-width: 620px;
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.svph-about .intro strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ---------- Trust badges ---------- */
+.svph-about .badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 24px;
+}
+
+.svph-about .badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.svph-about .badge-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--green-tint);
+  color: var(--green);
+  flex-shrink: 0;
+}
+
+.svph-about .badge-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Stat + facts ---------- */
+.svph-about .stat-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.svph-about .stat-number {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 0.85;
+  color: var(--red);
+}
+
+.svph-about .stat-label {
+  padding-bottom: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.svph-about .fact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 22px;
+  padding-left: 16px;
+  border-left: 2px solid var(--line);
+}
+
+.svph-about .fact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.svph-about .fact-item svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--red);
+}
+
+.svph-about .fact-item p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.svph-about .fact-item strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ---------- Compact footer facts row ---------- */
+.svph-about .footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.svph-about .footer-stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.svph-about .footer-stat svg {
+  color: var(--green);
+  flex-shrink: 0;
+}
+
+.svph-about .footer-stat span {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ---------- Visual — plain image, no box/frame ---------- */
+.svph-about .visual {
+  position: relative;
+  width: 100%;
+}
+
+.svph-about .visual-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: cover;
+}

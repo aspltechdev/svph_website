@@ -1,0 +1,62 @@
+/* StatsSection.css */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&display=swap');
+
+.stats-section {
+  background: #FAF9F6;
+  padding: 60px 20px;
+}
+
+.stats-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.stats-card {
+  padding: 28px 10px;
+  background: #FFFFFF;
+  border: 1px solid #E7E3D9;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px -14px rgba(20,24,26,0.12);
+  transition: all 0.3s ease;
+}
+
+.stats-card:nth-child(odd) {
+  border-top: 3px solid #C4161C;
+}
+
+.stats-card:nth-child(even) {
+  border-top: 3px solid #146C34;
+}
+
+.stats-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px -14px rgba(20,24,26,0.18);
+}
+
+.stats-number {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #14181A;
+  letter-spacing: 1px;
+}
+
+.stats-label {
+  display: block;
+  font-size: 0.85rem;
+  color: #5B6570;
+  letter-spacing: 2px;
+  margin-top: 6px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .stats-number { font-size: 2.4rem; }
+}

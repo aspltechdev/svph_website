@@ -12,6 +12,11 @@ import {
   FiHome,
 } from "react-icons/fi";
 import "./GallerySection.css";
+import hero1 from "../../assets/images/hero1.png";
+import hero2 from "../../assets/images/hero2.png";
+import hero3 from "../../assets/images/hero3.png";
+import hero4 from "../../assets/images/hero4.png";
+import hero5 from "../../assets/images/hero5.png";
 
 /* ------------------------------------------------------------------ */
 /*  DATA — replace image URLs with your own shoot whenever you like.   */
@@ -106,11 +111,11 @@ const GALLERY_ITEMS = [
 
 /* Hero slideshow — 5 relevant images, auto-rotating */
 const HERO_IMAGES = [
-  "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80", // premium hub exterior
-  "https://images.unsplash.com/photo-1726866672851-5b99c837603c?auto=format&fit=crop&w=1920&q=80", // aerial infrastructure
-  "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1920&q=80", // integrated transport hub
-  "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1920&q=80", // 24/7 surveillance
-  "https://images.unsplash.com/photo-1573348722427-f1d6819fdf98?auto=format&fit=crop&w=1920&q=80", // premium parking zones
+  hero1,
+  hero2,
+  hero3,
+  hero4,
+  hero5,
 ];
 
 /* ------------------------------------------------------------------ */
@@ -162,7 +167,7 @@ function GalleryHero() {
         />
       </AnimatePresence>
 
-      <div className="svph-hero__overlay" />
+      {/* <div className="svph-hero__overlay" /> */}
 
       <div className="svph-hero__content">
         <span className="svph-badge">
