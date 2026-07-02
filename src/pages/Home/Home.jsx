@@ -15,6 +15,7 @@ import CTASection from '../components/CTASection';
 const Home = () => {
   return (
     <>
+    
       <HeroSection />
       <StatsSection />
       <AboutSection />

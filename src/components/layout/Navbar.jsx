@@ -1,5 +1,6 @@
 // src/components/Navbar.jsx
 import React, { useState } from 'react';
+import { Link } from "react-router-dom";
 import './Navbar.css';
 
 const Navbar = () => {
@@ -10,12 +11,14 @@ const Navbar = () => {
       <div className="nav-container">
         <div className="nav-logo">SVPH</div>
         <div className={`nav-menu ${isOpen ? 'active' : ''}`}>
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#facilities">Facilities</a>
-          <a href="#parking">Parking</a>
-          <a href="#location">Location</a>
-          <a href="#contact" className="nav-cta">Book Now</a>
+         <Link to="/">Home</Link>
+<Link to="/about">About</Link>
+<Link to="/facilities">Facilities</Link>
+<Link to="/parking">Parking</Link>
+<Link to="/location">Location</Link>
+<Link to="/contact" className="nav-cta">
+  Book Now
+</Link>
         </div>
         <div className="nav-hamburger" onClick={() => setIsOpen(!isOpen)}>
           <span></span>
