@@ -1,0 +1,45 @@
+/* WhyChooseSection.css */
+.why-section {
+  background: #1a2a3a;
+  padding: 70px 20px;
+}
+
+.why-section h2 {
+  text-align: center;
+  font-size: 2.6rem;
+  color: #f5e6d3;
+  letter-spacing: 4px;
+  margin-bottom: 40px;
+}
+
+.why-grid {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px 30px;
+}
+
+.why-item {
+  background: rgba(201, 168, 124, 0.06);
+  padding: 14px 18px;
+  border-radius: 40px;
+  color: #d4c5b2;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.why-item:hover {
+  border-color: #c9a87c;
+  background: rgba(201, 168, 124, 0.12);
+}
+
+.why-check {
+  color: #c9a87c;
+  font-weight: 700;
+  font-size: 1.2rem;
+}

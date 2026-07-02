@@ -1,0 +1,41 @@
+/* RestaurantSection.css */
+.restaurant-section {
+  background: #0f1a26;
+  padding: 70px 20px;
+  border-top: 2px solid #c9a87c;
+  border-bottom: 2px solid #c9a87c;
+}
+
+.restaurant-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.restaurant-content h2 {
+  font-size: 2.4rem;
+  color: #f5e6d3;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.food-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px 40px;
+  font-size: 1.2rem;
+  color: #d4c5b2;
+}
+
+.food-grid span {
+  margin-right: 10px;
+  font-size: 1.8rem;
+}
+
+.food-note {
+  margin-top: 30px;
+  color: #c9a87c;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
