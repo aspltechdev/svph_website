@@ -1,0 +1,264 @@
+/* AboutSection.css */
+
+.about-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  background: #0f2a1f; /* deep green base */
+  color: #fff;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ---------- LEFT CONTENT ---------- */
+.about-content {
+  flex: 1 1 50%;
+  padding: 4rem 5%;
+  background: linear-gradient(135deg, #0f2a1f 0%, #1a4a30 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.75rem;
+  position: relative;
+  z-index: 2;
+}
+
+.about-title {
+  font-size: 1rem;
+  letter-spacing: 4px;
+  color: #b0e57c;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.about-highlight {
+  font-size: 4.5rem;
+  font-weight: 800;
+  color: #ff4d4d; /* red accent */
+  line-height: 1;
+  margin: 0;
+  text-shadow: 0 0 20px rgba(255, 77, 77, 0.3);
+}
+
+.about-sub {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 2px;
+  margin-top: -0.2rem;
+}
+
+.about-stats {
+  display: flex;
+  gap: 3rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #ff4d4d;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: #b0e57c;
+  max-width: 120px;
+  line-height: 1.2;
+}
+
+.about-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #e6f7e6;
+}
+
+.feature-icon {
+  font-size: 1.4rem;
+}
+
+.about-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #d4ecd4;
+  max-width: 500px;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.about-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2rem;
+  margin-top: 0.5rem;
+}
+
+.btn-primary {
+  background: #ff4d4d;
+  border: none;
+  padding: 0.9rem 2.2rem;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #fff;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 8px 20px rgba(255, 77, 77, 0.3);
+  letter-spacing: 1px;
+}
+
+.btn-primary:hover {
+  background: #e63e3e;
+  transform: scale(1.02);
+  box-shadow: 0 12px 28px rgba(255, 77, 77, 0.5);
+}
+
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.8rem;
+  font-weight: 600;
+  color: #b0e57c;
+}
+
+.contact-info span {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* ---------- RIGHT IMAGE + ROADS ---------- */
+.about-image-wrapper {
+  flex: 1 1 50%;
+  position: relative;
+  background: #0f2a1f;
+  overflow: hidden;
+  min-height: 500px;
+}
+
+.about-car-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.85) saturate(1.1);
+}
+
+/* Two road lines overlay (green / red theme) */
+.road-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 30%;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12%;
+  padding: 0 5%;
+}
+
+.road-line {
+  width: 100%;
+  height: 6px;
+  border-radius: 6px;
+  opacity: 0.9;
+}
+
+.road-line:first-child {
+  background: repeating-linear-gradient(
+    90deg,
+    #ff4d4d 0px,
+    #ff4d4d 20px,
+    transparent 20px,
+    transparent 40px
+  );
+}
+
+.road-line:last-child {
+  background: repeating-linear-gradient(
+    90deg,
+    #2ecc71 0px,
+    #2ecc71 20px,
+    transparent 20px,
+    transparent 40px
+  );
+}
+
+/* floating badge (like KHAMSA) */
+.floating-badge {
+  position: absolute;
+  top: 10%;
+  right: 5%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  padding: 0.8rem 1.8rem;
+  border-radius: 60px;
+  border-left: 4px solid #ff4d4d;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+.floating-badge span:first-child {
+  font-size: 0.9rem;
+  color: #ffb3b3;
+}
+
+.floating-badge span:last-child {
+  font-size: 1.4rem;
+  color: #b0e57c;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .about-content {
+    padding: 2.5rem 6%;
+  }
+  .about-highlight {
+    font-size: 3.2rem;
+  }
+  .about-sub {
+    font-size: 1.4rem;
+  }
+  .about-stats {
+    gap: 1.5rem;
+  }
+  .about-image-wrapper {
+    min-height: 350px;
+  }
+  .floating-badge {
+    top: 5%;
+    right: 5%;
+    padding: 0.5rem 1.2rem;
+  }
+  .floating-badge span:last-child {
+    font-size: 1rem;
+  }
+  .road-overlay {
+    height: 20%;
+  }
+}

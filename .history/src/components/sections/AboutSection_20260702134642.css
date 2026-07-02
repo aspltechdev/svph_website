@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+/* ---------- Tokens ---------- */
+.svph-about {
+  --red: #C4161C;
+  --red-dark: #8B0F14;
+  --red-tint: #FDEBEC;
+  --green: #146C34;
+  --green-dark: #0D4423;
+  --green-tint: #E9F5EE;
+  --white: #FFFFFF;
+  --paper: #FAF9F6;
+  --ink: #14181A;
+  --muted: #5B6570;
+  --line: #E7E3D9;
+
+  position: relative;
+  overflow: hidden;
+  background: var(--white);
+  padding: 36px 24px;
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+}
+
+.svph-about * {
+  box-sizing: border-box;
+}
+
+.svph-about .display {
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+.svph-about .inner {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- Corner accents ---------- */
+.svph-about .accent-corner {
+  position: absolute;
+  top: -90px;
+  left: -90px;
+  width: 280px;
+  height: 280px;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, var(--red), var(--red-dark));
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.svph-about .accent-glow {
+  position: absolute;
+  bottom: -120px;
+  right: -120px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: var(--green);
+  opacity: 0.06;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+/* ---------- Whole-section grid: LEFT text, RIGHT image full-height ---------- */
+.svph-about .section-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 992px) {
+  .svph-about .section-grid {
+    grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
+    gap: 48px;
+    align-items: stretch;
+  }
+
+  .svph-about .section-text { order: 1; }
+  .svph-about .section-visual { order: 2; }
+}
+
+.svph-about .section-text {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Eyebrow + Headline ---------- */
+.svph-about .eyebrow-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.svph-about .eyebrow-rule {
+  width: 32px;
+  height: 1px;
+  background:
