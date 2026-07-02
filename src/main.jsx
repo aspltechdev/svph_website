@@ -11,6 +11,7 @@ import HeroSection from './components/sections/HeroSection';
 import StatsSection from './components/sections/StatsSection';
 import AboutSection from './components/sections/AboutSection';
 import FacilitiesSection from './components/sections/FacilitiesSection';
+import GallerySection from './components/sections/GallerySection';
 import InfrastructureSection from './components/sections/InfrastructureSection';
 import RestaurantSection from './components/sections/RestaurantSection';
 import SecuritySection from './components/sections/SecuritySection';
@@ -27,6 +28,7 @@ const HomePage = () => {
       <StatsSection />
       <AboutSection />
       <FacilitiesSection />
+      <GallerySection />
       <InfrastructureSection />
       <RestaurantSection />
       <SecuritySection />

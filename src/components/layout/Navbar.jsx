@@ -13,6 +13,7 @@ const Navbar = () => {
           <a href="#home">Home</a>
           <a href="#about">About</a>
           <a href="#facilities">Facilities</a>
+          <a href="#gallery">Gallery</a>
           <a href="#parking">Parking</a>
           <a href="#location">Location</a>
           <a href="#contact" className="nav-cta">Book Now</a>
