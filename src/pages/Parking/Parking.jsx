@@ -1,19 +1,7 @@
-// pages/Parking.jsx
-import React from 'react';
-import ParkingSection from '../components/ParkingSection';
-import SecuritySection from '../components/SecuritySection';
-import LocationSection from '../components/LocationSection';
-import CTASection from '../components/CTASection';
+import ParkingSection from "../../components/sections/ParkingSection";
 
 const Parking = () => {
-  return (
-    <>
-      <ParkingSection />
-      <SecuritySection />
-      <LocationSection />
-      <CTASection />
-    </>
-  );
+  return <ParkingSection />;
 };
 
 export default Parking;

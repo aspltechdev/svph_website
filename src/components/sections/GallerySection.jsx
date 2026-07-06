@@ -99,24 +99,10 @@ const GALLERY_ITEMS = [
     img: "https://images.unsplash.com/photo-1703194531119-e8b98a555cb6?auto=format&fit=crop&w=1200&q=80",
     size: "normal",
   },
-//   {
-//     id: 8,
-//     category: "logistics",
-//     title: "Loading & Unloading",
-//     desc: "Dedicated logistics handling spaces.",
-//     img: "https://images.unsplash.com/photo-1553413077-190083ec01ff?auto=format&fit=crop&w=1200&q=80",
-//     size: "normal",
-//   },
 ];
 
 /* Hero slideshow — 5 relevant images, auto-rotating */
-const HERO_IMAGES = [
-  hero1,
-  hero2,
-  hero3,
-  hero4,
-  hero5,
-];
+const HERO_IMAGES = [hero1, hero2, hero3, hero4, hero5];
 
 /* ------------------------------------------------------------------ */
 /*  ANIMATION VARIANTS                                                  */
@@ -167,7 +153,8 @@ function GalleryHero() {
         />
       </AnimatePresence>
 
-      {/* <div className="svph-hero__overlay" /> */}
+      {/* Deep gradient wash — keeps the slideshow legible without flattening it */}
+      <div className="svph-hero__overlay" />
 
       <div className="svph-hero__content">
         <span className="svph-badge">

@@ -1,15 +1,7 @@
-// pages/Contact.jsx
-import React from 'react';
-import CTASection from '../components/CTASection';
-import LocationSection from '../components/LocationSection';
+import LocationSection from "../../components/sections/LocationSection";
 
 const Contact = () => {
-  return (
-    <>
-      <CTASection />
-      <LocationSection />
-    </>
-  );
+  return <LocationSection />;
 };
 
 export default Contact;

@@ -1,49 +1,69 @@
-// src/components/Navbar.jsx
-import React, { useState } from 'react';
-import './Navbar.css';
-
-const NAV_LINKS = [
-  { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About' },
-  { href: '#facilities', label: 'Facilities' },
-  { href: '#gallery', label: 'Gallery' },
-  { href: '#parking', label: 'Parking' },
-  { href: '#contact', label: 'Contact' },
-];
+import React from "react";
+import { NavLink } from "react-router-dom";
+import "./Navbar.css";
 
 const Navbar = () => {
-  const [isOpen, setIsOpen] = useState(false);
-
-  const closeMenu = () => setIsOpen(false);
-
   return (
-    <nav className="navbar">
-      <div className="nav-container">
-        <a href="#home" className="nav-logo" onClick={closeMenu}>
-          SVPH
-        </a>
-
-        <div className={`nav-menu ${isOpen ? 'active' : ''}`}>
-          {NAV_LINKS.map(({ href, label }) => (
-            <a key={href} href={href} onClick={closeMenu}>
-              {label}
-            </a>
-          ))}
-          <a href="#booking" className="nav-cta" onClick={closeMenu}>
-            Book Now
-          </a>
+    <header className="navbar">
+      <div className="navbar-container">
+        {/* Logo */}
+        <div className="logo">
+          <NavLink to="/">SVPH</NavLink>
         </div>
 
-        <div
-          className={`nav-hamburger ${isOpen ? 'active' : ''}`}
-          onClick={() => setIsOpen(!isOpen)}
-        >
-          <span></span>
-          <span></span>
-          <span></span>
+        {/* Navigation Links */}
+        <nav className="nav-links">
+          <NavLink
+            to="/"
+            className={({ isActive }) => (isActive ? "active" : "")}
+          >
+            Home
+          </NavLink>
+
+          <NavLink
+            to="/about"
+            className={({ isActive }) => (isActive ? "active" : "")}
+          >
+            About
+          </NavLink>
+
+          <NavLink
+            to="/facilities"
+            className={({ isActive }) => (isActive ? "active" : "")}
+          >
+            Facilities
+          </NavLink>
+
+          <NavLink
+            to="/gallery"
+            className={({ isActive }) => (isActive ? "active" : "")}
+          >
+            Gallery
+          </NavLink>
+
+          <NavLink
+            to="/parking"
+            className={({ isActive }) => (isActive ? "active" : "")}
+          >
+            Parking
+          </NavLink>
+
+          <NavLink
+            to="/contact"
+            className={({ isActive }) => (isActive ? "active" : "")}
+          >
+            Contact
+          </NavLink>
+        </nav>
+
+        {/* Book Now Button */}
+        <div className="book-btn">
+          <NavLink to="/booking" className="book-now-btn">
+            Book Now
+          </NavLink>
         </div>
       </div>
-    </nav>
+    </header>
   );
 };
 
